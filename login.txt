@@ -1,5 +1,5 @@
-<<<<<<< HEAD
+ HEAD
 "Login versión equipo" 
-=======
+
 "Login versión personal" 
->>>>>>> feature-login
+ feature-login
